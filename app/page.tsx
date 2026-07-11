@@ -55,7 +55,7 @@ export default function Home() {
             <div className="bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
 
               <img
-                src="/kentheman4.jpg"
+                src="/kentheman4.png"
                 alt="Ken The Man Mashup"
                 className="w-full h-80 object-cover"
               />
@@ -77,7 +77,7 @@ export default function Home() {
             <div className="bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
 
               <img
-                src="/djv52.jpg"
+                src="/djv52.png"
                 alt="DJ Vanity Five"
                 className="w-full h-80 object-cover"
               />
@@ -99,7 +99,7 @@ export default function Home() {
             <div className="bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
 
               <img
-                src="/djv53.jpg"
+                src="/djv53.png"
                 alt="New Release"
                 className="w-full h-80 object-cover"
               />
